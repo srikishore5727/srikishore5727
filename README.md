@@ -71,24 +71,24 @@ I'm **Sri Kishore S**, a full-stack developer who likes software that can be exp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/srikishore5727/agentcrash">AgentCrash</a></h3>
+      <p><strong><a href="https://github.com/srikishore5727/agentcrash">AgentCrash</a></strong></p>
       <p><b>Debugger &amp; flight recorder for AI agents.</b> Trace every tool call, set breakpoints, inspect failures and replay safely — evidence-backed root causes, local-first and framework-agnostic.</p>
       <p><code>Python</code> · <code>FastAPI</code> · <code>React</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/srikishore5727/version-aware-docs-assistant">Version-Aware Docs Assistant</a></h3>
+      <p><strong><a href="https://github.com/srikishore5727/version-aware-docs-assistant">Version-Aware Docs Assistant</a></strong></p>
       <p><b>Grounded answers across v1 / v2 / v3 API docs.</b> Hybrid BM25 + embedding retrieval, code-validated citations, version filters and superseded-doc warnings, gated by a 30-question golden set in CI.</p>
       <p><code>Python</code> · <code>RAG</code> · <code>Gemini</code> · <a href="https://vada-nds8.onrender.com">Live demo</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/srikishore5727/GigTrack">GigTrack</a></h3>
+      <p><strong><a href="https://github.com/srikishore5727/GigTrack">GigTrack</a></strong></p>
       <p><b>Free tax &amp; earnings dashboard for India's gig workers.</b> Multi-platform CSV import, expense tracking, old vs new tax-regime calculation and PDF / Excel export. Built for the Kalvium BuildReal Hackathon.</p>
       <p><code>React</code> · <code>Tailwind CSS</code> · <code>Firebase</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/srikishore5727/campusfix">CampusFix</a></h3>
+      <p><strong><a href="https://github.com/srikishore5727/campusfix">CampusFix</a></strong></p>
       <p><b>Multi-campus complaint &amp; maintenance tracker.</b> Tenant-isolated campuses, verified onboarding, photo-proof reports, upvotes and a realtime Open → In Progress → Resolved workflow.</p>
       <p><code>Next.js</code> · <code>Supabase</code> · <code>TypeScript</code> · <a href="https://campusfix-v1.vercel.app/">Live demo</a></p>
     </td>
