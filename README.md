@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=2" alt="SRI KISHORE S — C, Linux, GDB, Python, TypeScript, React" width="100%" />
+  <img src="assets/hero-banner.svg" alt="SRI KISHORE S — C, Linux, GDB, Python, TypeScript, React" width="100%" />
 </div>
 
 <div align="center">
