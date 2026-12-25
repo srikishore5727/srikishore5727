@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">SRI KISHORE S — debugging-first full-stack developer</title>
+  <desc id="heroDesc">C, Linux, GDB, Python, TypeScript and React. A GDB session breaks at root_cause in core.c.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d111b"/>
+      <stop offset="0.55" stop-color="#1a1b26"/>
+      <stop offset="1" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e0e6ff"/>
+      <stop offset="0.5" stop-color="#a9c4ff"/>
+      <stop offset="1" stop-color="#bb9af7"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bb9af7" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7aa2f7" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#7aa2f7" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#07080d" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- card background -->
+  <rect x="2" y="2" width="1196" height="296" rx="26" fill="url(#bg)" stroke="#414868" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="296" rx="26" fill="url(#grid)"/>
+  <circle cx="1110" cy="10" r="240" fill="url(#glowPurple)"/>
+  <circle cx="620" cy="310" r="270" fill="url(#glowBlue)"/>
+
+  <!-- eyebrow -->
+  <rect x="56" y="34" width="334" height="30" rx="15" fill="#1f2335" stroke="#414868" stroke-width="1"/>
+  <circle cx="76" cy="49" r="5" fill="#9ece6a"/>
+  <text x="90" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.25" fill="#7dcfff">SOFTWARE ENGINEER · DEBUGGING-FIRST</text>
+
+  <!-- name and positioning line -->
+  <text x="56" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="1.5" fill="url(#nameFill)">SRI KISHORE S</text>
+  <text x="58" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#a9b1d6">Systems-level debugging meets end-to-end product engineering.</text>
+
+  <!-- stack chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#c0caf5">
+    <rect x="56" y="204" width="54" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="74" cy="220" r="4.2" fill="#7aa2f7"/>
+    <text x="86" y="225">C</text>
+
+    <rect x="120" y="204" width="84" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="138" cy="220" r="4.2" fill="#e0af68"/>
+    <text x="150" y="225">Linux</text>
+
+    <rect x="214" y="204" width="68" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="232" cy="220" r="4.2" fill="#f7768e"/>
+    <text x="244" y="225">GDB</text>
+
+    <rect x="292" y="204" width="92" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="310" cy="220" r="4.2" fill="#9ece6a"/>
+    <text x="322" y="225">Python</text>
+
+    <rect x="394" y="204" width="126" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="412" cy="220" r="4.2" fill="#7dcfff"/>
+    <text x="424" y="225">TypeScript</text>
+
+    <rect x="530" y="204" width="82" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="548" cy="220" r="4.2" fill="#bb9af7"/>
+    <text x="560" y="225">React</text>
+  </g>
+
+  <!-- gdb terminal -->
+  <g>
+    <rect x="728" y="48" width="416" height="204" rx="16" fill="#16161e" stroke="#414868" stroke-width="1.5" filter="url(#shadow)"/>
+    <path d="M744 48 H1128 A16 16 0 0 1 1144 64 V84 H728 V64 A16 16 0 0 1 744 48 Z" fill="#1f2335"/>
+    <line x1="728" y1="84" x2="1144" y2="84" stroke="#2c3248" stroke-width="1"/>
+    <circle cx="752" cy="66" r="5.5" fill="#f7768e"/>
+    <circle cx="772" cy="66" r="5.5" fill="#e0af68"/>
+    <circle cx="792" cy="66" r="5.5" fill="#9ece6a"/>
+    <text x="812" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8f97b3">gdb — root-cause session</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="500" fill="#c0caf5">
+      <text x="748" y="112"><tspan fill="#7aa2f7" font-weight="700">$</tspan> gdb ./app</text>
+      <text x="748" y="134"><tspan fill="#9ece6a" font-weight="700">(gdb)</tspan> break root_cause</text>
+      <text x="748" y="156"><tspan fill="#9ece6a" font-weight="700">(gdb)</tspan> run</text>
+      <text x="748" y="178" fill="#e0af68">Breakpoint 1 at core.c:42</text>
+      <rect x="738" y="188" width="396" height="22" rx="5" fill="#7aa2f7" fill-opacity="0.13"/>
+      <rect x="738" y="188" width="3" height="22" rx="1.5" fill="#7aa2f7"/>
+      <text x="748" y="204"><tspan fill="#ff9e64" font-weight="700">&gt;</tspan> #0  root_cause () at core.c:42</text>
+      <text x="748" y="226" fill="#7f88a6">  #1  ship () at main.c:9</text>
+    </g>
+  </g>
+</svg>
