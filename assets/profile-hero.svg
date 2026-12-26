@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">SRI KISHORE S — debugging-first full-stack developer</title>
-  <desc id="heroDesc">C, Linux, GDB, Python, TypeScript and React. A GDB session breaks at root_cause in core.c.</desc>
+  <desc id="heroDesc">C, Linux, GDB, Python, SQL, TypeScript and React. A GDB session breaks at root_cause in core.c.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d111b"/>
@@ -67,13 +67,17 @@
     <circle cx="310" cy="220" r="4.2" fill="#9ece6a"/>
     <text x="322" y="225">Python</text>
 
-    <rect x="394" y="204" width="126" height="32" rx="16" fill="#24283b" stroke="#414868"/>
-    <circle cx="412" cy="220" r="4.2" fill="#7dcfff"/>
-    <text x="424" y="225">TypeScript</text>
+    <rect x="394" y="204" width="68" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="412" cy="220" r="4.2" fill="#ff9e64"/>
+    <text x="424" y="225">SQL</text>
 
-    <rect x="530" y="204" width="82" height="32" rx="16" fill="#24283b" stroke="#414868"/>
-    <circle cx="548" cy="220" r="4.2" fill="#bb9af7"/>
-    <text x="560" y="225">React</text>
+    <rect x="472" y="204" width="126" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="490" cy="220" r="4.2" fill="#7dcfff"/>
+    <text x="502" y="225">TypeScript</text>
+
+    <rect x="608" y="204" width="82" height="32" rx="16" fill="#24283b" stroke="#414868"/>
+    <circle cx="626" cy="220" r="4.2" fill="#bb9af7"/>
+    <text x="638" y="225">React</text>
   </g>
 
   <!-- gdb terminal -->

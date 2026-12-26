@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/hero-banner.svg" alt="SRI KISHORE S — C, Linux, GDB, Python, TypeScript, React" width="100%" />
+  <img src="assets/profile-hero.svg" alt="SRI KISHORE S — C, Linux, GDB, Python, SQL, TypeScript, React" width="100%" />
 </div>
 
 <div align="center">
 
-**Debugging-first full-stack developer** · C · Linux · GDB · Python · TypeScript · React
+**Debugging-first full-stack developer** · C · Linux · GDB · Python · SQL · TypeScript · React
 
 I build tools that make failures explainable — like [AgentCrash](https://github.com/srikishore5727/agentcrash), a debugger and flight recorder for AI agents.
 
@@ -20,7 +20,7 @@ I build tools that make failures explainable — like [AgentCrash](https://githu
 
 ## About me
 
-I'm **Sri Kishore S**, a full-stack developer who likes software that can be explained when it breaks. That curiosity runs from a **C stack frame in GDB on Linux** to **Python AI services**, **TypeScript / Next.js** frontends, and the tests, CI and docs that keep them shippable.
+I'm **Sri Kishore S**, a full-stack developer who likes software that can be explained when it breaks. That curiosity runs from a **C stack frame in GDB on Linux** to **Python AI services**, **SQL data models**, **TypeScript / Next.js** frontends, and the tests, CI and docs that keep them shippable.
 
 - **Debugging first** — I trace failures to their root cause instead of patching symptoms; [AgentCrash](https://github.com/srikishore5727/agentcrash) applies that to autonomous AI agents.
 - **End-to-end** — comfortable owning a product across data, API, UI, tests, CI and documentation.
@@ -55,6 +55,7 @@ I'm **Sri Kishore S**, a full-stack developer who likes software that can be exp
 <p><strong>Backend, data &amp; tools</strong><br/>
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
